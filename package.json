@@ -1,0 +1,16 @@
+{
+  "name": "design-drift-inspector",
+  "version": "0.1.0",
+  "description": "Stop AI agents from breaking your design system. Deterministic design-token drift inspector for CLI and browser.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhynixClub (https://joinphynixclub.com)",
+  "homepage": "https://joinphynixclub.com",
+  "bin": { "design-drift": "bin/design-drift.mjs" },
+  "main": "src/engine.mjs",
+  "exports": { ".": "./src/engine.mjs" },
+  "files": ["bin", "src", "docs", "examples", "skills", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "scan:example": "node bin/design-drift.mjs scan ./examples --tokens ./examples/tokens.json" },
+  "keywords": ["design-system", "design-tokens", "linter", "drift", "ai-agents", "tailwind", "css"]
+}

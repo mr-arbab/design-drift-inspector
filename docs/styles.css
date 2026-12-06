@@ -1,0 +1,30 @@
+:root{--accent:#FD5603;--sky:#9CDAF9;--ink:#14213d;--muted:#5b6475;--line:#d9e3ea;--bg:#f6fbfe}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,var(--sky),#e8f6fd);border-bottom:4px solid var(--accent);padding:28px 0 20px}
+.eyebrow{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{margin:4px 0;font-size:clamp(26px,5vw,40px)}
+.tag{margin:0 0 8px;font-size:18px}.privacy{margin:0;font-size:14px;color:var(--muted)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.bar h2{margin:0 auto 0 0;font-size:20px}
+button,select{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.bar label{margin-left:auto;font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.bar label{margin-left:0}}
+section>label{display:block;font-weight:600;margin-bottom:4px}
+textarea{width:100%;min-height:280px;padding:10px;border:1px solid var(--line);border-radius:8px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical;background:#fff}
+.error{background:#fde8e8;border:1px solid #f5b5b5;padding:10px 12px;border-radius:8px;color:#8a1010}
+.summary{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px}
+.chip.error{background:#fde8e8;color:#8a1010}.chip.warning{background:#fff1e6;color:#8a3a00}.chip.info{background:#e8f6fd;color:#1c4a63}
+.finding{background:#fff;border:1px solid var(--line);border-left:5px solid var(--sky);border-radius:8px;padding:10px 12px;margin-bottom:8px;overflow-wrap:anywhere}
+.finding.error{border-left-color:#d00000}.finding.warning{border-left-color:var(--accent)}
+.finding h3{margin:0 0 4px;font-size:15px}
+.finding p{margin:2px 0;font-size:14px}
+code{font:13px ui-monospace,Menlo,Consolas,monospace;background:#eef4f8;padding:1px 5px;border-radius:4px}
+.fix code{background:#e8f6fd}
+footer{padding:24px 16px;font-size:13px;color:var(--muted)}

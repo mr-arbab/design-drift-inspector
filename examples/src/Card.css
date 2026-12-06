@@ -1,0 +1,15 @@
+/* Synthetic fixture: a card component with deliberate drift. */
+:root { --color-brand-extra: #123456; }
+
+.card {
+  background: var(--color-surface);          /* valid token usage */
+  color: #1a1a2e;                            /* hardcoded, matches token "text" */
+  border: 1px solid #ff5604;                 /* off-system: near primary but not equal */
+  padding: 13px 16px;                        /* 13px is off-scale */
+  border-radius: 6px;                        /* off-system radius */
+  font-size: 15px;                           /* off-scale font size */
+  font-weight: 600;                          /* off-scale weight */
+}
+.card__title { font-size: 1.5rem; margin-bottom: 8px; color: var(--color-primry); }
+/* color: #abcdef; padding: 99px;   <- commented out, ignored */
+.card__price { width: calc(100% - 7px); padding: $gutter; color: hsl(20, 99%, 50%); }

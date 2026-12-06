@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Design Drift Inspector — PhynixClub</title>
+<meta name="description" content="Stop AI agents from breaking your design system. Paste design tokens and source code; inspection runs locally in your browser.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow"><a href="https://joinphynixclub.com">PhynixClub</a> · Source 006</p>
+    <h1>Design Drift Inspector</h1>
+    <p class="tag">Stop AI agents from breaking your design system.</p>
+    <p class="privacy">🔒 Everything runs locally in this page. Your code is never uploaded, executed or stored.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bar">
+    <button id="demo" type="button">Load demo</button>
+    <button id="run" type="button" class="primary">Inspect</button>
+    <label>Source type
+      <select id="kind"><option value="css">CSS</option><option value="tsx">JSX / TSX</option><option value="html">HTML</option></select>
+    </label>
+  </div>
+  <div class="grid">
+    <section><label for="tokens">Design tokens (JSON)</label><textarea id="tokens" spellcheck="false" placeholder='{"colors":{"primary":"#FD5603"}}'></textarea></section>
+    <section><label for="source">Source code</label><textarea id="source" spellcheck="false" placeholder=".btn { color: #FD5603; }"></textarea></section>
+  </div>
+  <p id="error" class="error" role="alert" hidden></p>
+  <section id="results" hidden>
+    <div class="bar"><h2>Results</h2><button id="copy" type="button">Copy JSON</button><button id="download" type="button">Download JSON</button></div>
+    <div id="summary" class="summary"></div>
+    <div id="findings"></div>
+  </section>
+</main>
+<footer class="wrap"><p>MIT · v0.1.0 · Deterministic static analysis of literal values only — see the README for limitations. Built by <a href="https://joinphynixclub.com">PhynixClub</a>.</p></footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
