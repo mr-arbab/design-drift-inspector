@@ -7,12 +7,14 @@ description: Detect and fix design-system drift (hardcoded colors, off-scale spa
 
 Deterministic checker that compares source values against the project's declared design tokens. Requires Node.js 20+.
 
+[Repository](https://github.com/mr-arbab/design-drift-inspector) · [Online inspector](https://mr-arbab.github.io/design-drift-inspector/docs/) · [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/024d7949-dd61-41fa-9dc9-545f1d536026)
+
 ## Steps
 
 1. **Locate tokens.** Find the project's token file (e.g. `tokens.json`, `design-tokens.json`, a theme file). The inspector needs this schema: `{"colors":{},"fontSizes":{},"fontWeights":{},"spacing":{},"radii":{}}` with optional `"variables": ["--extra"]`. If none exists, ask the user; never invent tokens. Convert a theme file into this schema only when values map exactly.
 2. **Run on relevant files only** (changed UI files or the component folder):
-   `npx design-drift-inspector scan <path> --tokens <tokens.json> --format json`
-   (or `node bin/design-drift.mjs scan …` inside the inspector repo). Scans are read-only.
+   `node /path/to/design-drift-inspector/bin/design-drift.mjs scan <path> --tokens <tokens.json> --format json`
+   using a clone of the repository. Scans are read-only.
 3. **Interpret findings.** Each has `ruleId`, `severity`, `file`, `line`, `detected`, `expected`, `suggestion`.
    - `DD001` (warning): hardcoded value equals a token → replace with `suggestion` (e.g. `var(--color-primary)`).
    - `DD002` error off-system color; `DD004`–`DD007` off-scale font size/weight, spacing, radius → pick the intended allowed value from `expected`; if the intent is unclear, ask the user.

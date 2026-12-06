@@ -2,7 +2,8 @@
 title: "Design Drift Inspector: stop AI agents from breaking your design system"
 organization: PhynixClub
 version: 0.1.0
-status: draft — not published
+status: published
+permalink: https://joinphynixclub.com/explore/p/024d7949-dd61-41fa-9dc9-545f1d536026
 ---
 
 # Design Drift Inspector: stop AI agents from breaking your design system
@@ -52,3 +53,5 @@ With the bundled Agent Skill, Codex or Claude Code follows this loop itself, and
 Scans are read-only. The browser inspector has no network calls and stores nothing. The tool analyzes literal values only; a clean report means no drift in supported syntax, not complete compliance. See the README for the full list.
 
 Built by [PhynixClub](https://joinphynixclub.com). MIT licensed.
+
+[Repository](https://github.com/mr-arbab/design-drift-inspector) · [Online inspector](https://mr-arbab.github.io/design-drift-inspector/docs/) · [Agent Skill](https://github.com/mr-arbab/design-drift-inspector/blob/main/skills/design-drift/SKILL.md)

@@ -4,6 +4,8 @@
 
 A zero-dependency, deterministic inspector that compares the design values in your source code against an explicit design-token file. It runs as a CLI (Node.js 20+) and as a static browser page that shares the same engine. Built by [PhynixClub](https://joinphynixclub.com). MIT licensed. Version 0.1.0.
 
+[Online inspector](https://mr-arbab.github.io/design-drift-inspector/docs/) · [Agent Skill](https://github.com/mr-arbab/design-drift-inspector/blob/main/skills/design-drift/SKILL.md) · [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/024d7949-dd61-41fa-9dc9-545f1d536026)
+
 ## The problem
 
 AI coding agents and tired humans paste `#ff5604` next to your `#FD5603` brand color, use `13px` padding on a 4/8/12/16 scale, or reference `var(--color-primry)`. Nothing fails; the UI just drifts. This tool finds those values and tells you which token was probably meant, without guessing.
@@ -11,7 +13,7 @@ AI coding agents and tired humans paste `#ff5604` next to your `#FD5603` brand c
 ## Quick start
 
 ```bash
-git clone <repository-url> design-drift-inspector && cd design-drift-inspector
+git clone https://github.com/mr-arbab/design-drift-inspector.git && cd design-drift-inspector
 node bin/design-drift.mjs scan ./examples --tokens ./examples/tokens.json
 ```
 
